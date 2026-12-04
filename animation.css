@@ -1,0 +1,103 @@
+.animation-showcase {
+  padding: 4rem 1.5rem;
+  background: linear-gradient(180deg, #fff7f1, #fff0ee, #fff7f1);
+}
+
+.animation-card {
+  max-width: 1120px;
+  margin: auto;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  border: 1px solid rgba(214, 61, 87, .15);
+  border-radius: 2rem;
+  background: #fffdfb;
+  box-shadow: 0 22px 60px rgba(129, 0, 43, .1);
+}
+
+.animation-copy h2 {
+  color: #81002b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.12;
+}
+
+.animation-copy h2 em { color: #d63d57; }
+.animation-copy p { color: #6e4650; line-height: 1.75; }
+
+.animation-frame {
+  position: relative;
+  margin: 0;
+  padding: .7rem;
+  border-radius: 1.5rem;
+  background: #ffe6e5;
+  box-shadow: 0 16px 40px rgba(129, 0, 43, .14);
+}
+
+.animation-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 1rem;
+  background: #ffe1e8;
+}
+
+.animation-toggle {
+  position: absolute;
+  right: 1rem;
+  bottom: 2.6rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: #fffdfb;
+  color: #b90725;
+  cursor: pointer;
+}
+
+.animation-frame figcaption {
+  padding: .7rem .3rem .1rem;
+  color: #8a5360;
+  font-size: .82rem;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .animation-card { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+
+body.theme-dark .animation-showcase {
+  background: linear-gradient(180deg, #1e1517, #28191e, #1e1517);
+}
+
+body.theme-dark .animation-card {
+  background: #2b2024;
+  border-color: rgba(255, 255, 255, .12);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, .32);
+}
+
+body.theme-dark .animation-kicker,
+body.theme-dark .animation-copy h2 em {
+  color: #ff9aa7;
+}
+
+body.theme-dark .animation-copy h2 {
+  color: #fff2f3;
+}
+
+body.theme-dark .animation-copy p,
+body.theme-dark .animation-frame figcaption {
+  color: #e8cfd3;
+}
+
+body.theme-dark .animation-frame {
+  background: #3a252c;
+}
+
+body.theme-dark .animation-toggle {
+  background: #2b2024;
+  color: #ff9aa7;
+}
